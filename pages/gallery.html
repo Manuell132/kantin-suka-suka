@@ -27,7 +27,7 @@
           <nav>
             <a href="./about.html">Tentang Kami</a>
             <a href="./contact.html">Kontak</a>
-            <a href="./gallery.html">Galeri<div class="current"></div></a>
+            <a href="./gallery.html" class="current">Galeri</a>
             <a href="./products.html">Menu</a>
             <a href="./pricing.html">Harga dan Paket</a>
           </nav>
@@ -35,25 +35,79 @@
       </div>
     </header>
 
-   <main>
-  <section class="main-header">
-    <h1>Galeri</h1>
-  </section>
+    <aside>
+      <div class="sidebar-content">
+        <div class="sidebar-title">
+          <strong>Daftar Isi Galeri</strong>
+        </div>
+        <ul>
+          <li><a href="#canteen-atmosphere">Suasana Kantin</a></li>
+          <li><a href="#serving-area">Area Penyajian</a></li>
+          <li><a href="#food-and-drinks">Hidangan &amp; Minuman</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-arrow">&gt;</div>
+    </aside>
 
-  <section class="gallery-section" id="gallery-section-1">
-    <div class="gallery-grid">
-      <figure class="gallery-item item-1" style="--foto: url('/assets/images/gallery/canteen-facillities.jpg')"></figure>
-      <figure class="gallery-item item-2" style="--foto: url('/assets/images/gallery/canteen.jpg')"></figure>
-      <figure class="gallery-item item-3" style="--foto: url('/assets/images/gallery/menu-favorite.jpeg')"></figure>
-      <figure class="gallery-item item-4" style="--foto: url('/assets/images/gallery/chef.jpg')"></figure>
-      <figure class="gallery-item item-5" style="--foto: url('/assets/images/gallery/kitchen.jpg')"></figure>
-      <figure class="gallery-item item-6" style="--foto: url('/assets/images/gallery/ice-orange.jpg')"></figure>
-    </div>
-  </section>
+    <main>
+      <section class="main-header">
+        <h1>Galeri</h1>
+      </section>
 
-     </main>
+      <section id="canteen-atmosphere">
+        <div class="content">
+          <h2>Suasana Kantin</h2>
+          <p>Area Kantin Suka-Suka</p>
+          
+          <div class="gallery-photos">
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/canteen-facillities.jpg" alt="Interior Kantin" />
+              <figcaption>Interior Kantin</figcaption>
 
+            </figure>
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/canteen.jpg" alt="Suasana Kantin" />
+              <figcaption>Suasana Kantin</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
 
+      <section id="serving-area">
+        <div class="content">
+          <h2>Area Penyajian</h2>
+          <p>Area Dapur Kantin Suka-Suka</p>
+          <div class="gallery-photos">
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/chef.jpg" alt="Juru Masak" />
+              <figcaption>Juru Masak</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/kitchen.jpg" alt="Area Penyajian" />
+              <figcaption>Dapur</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="food-and-drinks">
+        <div class="content">
+          <h2>Hidangan &amp; Minuman</h2>
+          <p>Menu Andalan Kantin Suka-Suka</p>
+          <div class="gallery-photos">
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/menu-favorite.jpeg" alt="Makanan Favorit" />
+              <figcaption>Makanan Favorit</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="/assets/images/gallery/ice-orange.jpg" alt="Minuman Favorit" />
+              <figcaption>Minuman Favorit</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+ 
     <footer>
       <div class="company-brief-description">
         <a href="../index.html" class="brand-link">
@@ -68,12 +122,12 @@
           </div>
         </a>
         <div class="brief-description">
+
           <div class="official-email">
-            <strong>Email Resmi:</strong>
-            <a href="mailto:kantinsukasuka@smkkristensejahtera.sch.id"
-              >kantinsukasuka@smkkristensejahtera.sch.id</a
-            >
+          <strong>Email Resmi:</strong>
+          <a href="kantinsukasuka@smkkristensejahtera.sch.id">kantinsukasuka@smkkristensejahter.sch.id</a>
           </div>
+
           <div class="located-at">
             <strong>Terletak Di:</strong>
             <p>Jl. Sukacita Sejahtera 2 No.5</p>
@@ -124,18 +178,10 @@
       <div class="social-media">
         <strong>Sosial Media</strong>
         <ul>
-          <li>
-            <a href="https://instagram.com">@kantinsukasuka.id (Instagram)</a>
-          </li>
-          <li>
-            <a href="https://www.tiktok.com">@kantinsukasuka (TikTok)</a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com">@kantinsukasuka (Youtube)</a>
-          </li>
-          <li>
-            <a href="https://x.com">@kantinsukasuka (X / Twitter)</a>
-          </li>
+          <li><a href="#instagram">@kantinsukasuka.id (Instagram)</a></li>
+          <li><a href="#tiktok">@kantinsukasuka (TikTok)</a></li>
+          <li><a href="#youtube">@kantinsukasuka (Youtube)</a></li>
+          <li><a href="#twitter">@kantinsukasuka (X / Twitter)</a></li>
         </ul>
       </div>
     </footer>
